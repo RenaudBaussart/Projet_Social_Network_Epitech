@@ -59,7 +59,8 @@ const Addcomment = ({ postId, onCommentAdded, user }) => {
           value={message}
           onChange={(e) => setMessage(e.target.value)}
           placeholder="Écrivez un commentaire..."
-          className="flex-1 py-2 bg-transparent border-none text-sm text-slate-800 placeholder:text-slate-500 focus:ring-0 transition-all resize-none overflow-hidden"
+          maxlength="255"
+          className="flex-1 py-2 bg-transparent border-none text-sm text-slate-800 placeholder:text-slate-500 focus:ring-0 transition-all resize-none overflow-hidden overflow-wrap:break-word"
           onKeyDown={(e) => {
             if (e.key === "Enter" && !e.shiftKey) {
               e.preventDefault();

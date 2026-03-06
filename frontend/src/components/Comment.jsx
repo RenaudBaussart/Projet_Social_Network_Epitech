@@ -57,7 +57,7 @@ const Comment = ({ data, currentUser, onDeleteSuccess }) => {
 
       <div className="flex flex-col flex-1 min-w-0">
         <div className="flex items-start gap-2">
-          <div className="flex-1 bg-slate-100/80 rounded-2xl rounded-tl-none px-4 py-2 shadow-sm">
+          <div className="flex-1 bg-slate-100/80 rounded-2xl rounded-tl-none px-4 py-2 shadow-sm w-5/6">
             <div className="flex justify-between items-center mb-0.5">
               <p className="font-bold text-slate-800 text-[11px] hover:underline cursor-pointer">
                 {fullName}
@@ -97,7 +97,7 @@ const Comment = ({ data, currentUser, onDeleteSuccess }) => {
                 </div>
               </form>
             ) : (
-              <p className="text-slate-700 text-sm leading-snug break-words pb-1">
+              <p className="text-slate-700 text-sm leading-snug break-words pb-1 ">
                 {commentContent}
               </p>
             )}

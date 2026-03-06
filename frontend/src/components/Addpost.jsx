@@ -63,6 +63,7 @@ const Addpost = ({ onPostCreated, user }) => {
             placeholder="Quoi de neuf ?"
             className="w-full p-3 bg-slate-50 border border-slate-100 rounded-lg text-sm text-slate-800 placeholder:text-slate-400 focus:outline-none focus:ring-2 focus:ring-blue-500/20 focus:border-blue-500 transition-all resize-none"
             disabled={isSubmitting}
+            maxlength="255"
           />
         </div>
 
